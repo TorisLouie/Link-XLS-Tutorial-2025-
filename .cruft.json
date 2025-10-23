@@ -1,0 +1,33 @@
+{
+  "template": "https://github.com/linkml/linkml-project-cookiecutter",
+  "commit": "339a86ee04197c40189330387c15781e3b1308f4",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "My-Link-xls-2025",
+      "__project_slug": "my_link_xls_2025",
+      "github_org": "Cognigenix Data Solutions",
+      "__source_path": "src/my_link_xls_2025/schema/my_link_xls_2025.yaml",
+      "project_description": "This is the Test of XLS for YAML",
+      "full_name": "TLOU",
+      "email": "tl2cmg@gmail.com",
+      "__author": "TLOU <tl2cmg@gmail.com>",
+      "license": "MIT",
+      "main_schema_class": "Person",
+      "create_python_classes": "Yes",
+      "use_schemasheets": "Yes",
+      "google_sheet_id": "1wVoaiFg47aT9YWNeRfTZ8tYHN8s8PAuDx5i2HUcDpvQ",
+      "google_sheet_tabs": "personinfo enums",
+      "__google_sheet_module": "personinfo_enums",
+      "github_token_for_pypi_deployment": "PYPI_PASSWORD",
+      "_copy_without_render": [
+        "justfile",
+        "src/docs/js/*",
+        "src/docs/javascript/*"
+      ],
+      "_template": "https://github.com/linkml/linkml-project-cookiecutter",
+      "_commit": "339a86ee04197c40189330387c15781e3b1308f4"
+    }
+  },
+  "directory": null
+}

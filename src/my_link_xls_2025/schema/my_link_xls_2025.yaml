@@ -1,0 +1,23 @@
+---
+id: https://w3id.org/cognigenix-data-solutions/my-link-xls-2025
+name: My-Link-xls-2025
+title: My-Link-xls-2025
+description: |-
+  This is the Test of XLS for YAML
+license: MIT
+see_also:
+  - https://cognigenix-data-solutions.github.io/My-Link-xls-2025
+
+prefixes:
+  my_link_xls_2025: https://w3id.org/cognigenix-data-solutions/my-link-xls-2025/
+  linkml: https://w3id.org/linkml/
+  biolink: https://w3id.org/biolink/
+  schema: http://schema.org/
+  PATO: http://purl.obolibrary.org/obo/PATO_
+  example: https://example.org/
+default_prefix: my_link_xls_2025
+default_range: string
+
+imports:
+  - linkml:types
+  - personinfo_enums
